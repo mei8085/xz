@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_lzip_decoder.dir/tests/test_lzip_decoder.c.o -o tests_bin/test_lzip_decoder  liblzma.a 

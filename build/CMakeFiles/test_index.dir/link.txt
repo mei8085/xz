@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_index.dir/tests/test_index.c.o -o tests_bin/test_index  liblzma.a 

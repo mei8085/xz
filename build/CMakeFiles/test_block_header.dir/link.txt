@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_block_header.dir/tests/test_block_header.c.o -o tests_bin/test_block_header  liblzma.a 

@@ -443,6 +443,13 @@ lzma_stream_decoder_init(
 		coder->index_hash = NULL;
 	}
 
+	// If this object is being reinitialized, free the Block decoder left
+	// over from the previous Stream. Otherwise its memory would stay
+	// allocated outside the new memory usage limit and lzma_memusage()
+	// would under-report the memory that is actually in use. This is a
+	// no-op on the first initialization.
+	lzma_next_end(&coder->block_decoder, allocator);
+
 	coder->memlimit = my_max(1, memlimit);
 	coder->memusage = LZMA_MEMUSAGE_BASE;
 	coder->tell_no_check = (flags & LZMA_TELL_NO_CHECK) != 0;

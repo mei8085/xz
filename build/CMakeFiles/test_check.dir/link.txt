@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_check.dir/tests/test_check.c.o -o tests_bin/test_check  liblzma.a 

@@ -389,6 +389,11 @@ lzma_lzip_decoder_init(
 		coder->lzma_decoder = LZMA_NEXT_CODER_INIT;
 	}
 
+	// If this object is being reinitialized, free the LZMA decoder left
+	// over from the previous member so that its memory cannot stay hidden
+	// from the new memory usage limit. No-op on the first initialization.
+	lzma_next_end(&coder->lzma_decoder, allocator);
+
 	coder->sequence = SEQ_ID_STRING;
 	coder->memlimit = my_max(1, memlimit);
 	coder->memusage = LZMA_MEMUSAGE_BASE;

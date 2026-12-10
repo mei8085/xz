@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_stream_flags.dir/tests/test_stream_flags.c.o -o tests_bin/test_stream_flags  liblzma.a 

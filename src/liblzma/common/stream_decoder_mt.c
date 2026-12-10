@@ -205,6 +205,13 @@ struct lzma_stream_coder {
 	/// \note       Use mutex with operations that need it.
 	lzma_outq outq;
 
+	/// The allocator provided at initialization. It is kept here because
+	/// stream_decoder_mt_memconfig() may need to free cached memory when
+	/// the memory usage limit is lowered. The application must not change
+	/// the allocator before calling lzma_end(), so storing the pointer is
+	/// safe (the same requirement already applies to the worker threads).
+	const lzma_allocator *allocator;
+
 	mythread_mutex mutex;
 	mythread_cond cond;
 
@@ -245,6 +252,18 @@ struct lzma_stream_coder {
 	/// in threaded mode. This is
 	/// mem_next_filters + mem_next_in + memory needed for lzma_outbuf.
 	uint64_t mem_next_block;
+
+	/// Amount of memory needed to continue decoding the Block whose
+	/// Header has already been parsed. In threaded mode this is
+	/// mem_next_block; in direct mode it is mem_next_filters. It is zero
+	/// when no Block is waiting to be initialized.
+	///
+	/// This is used by stream_decoder_mt_memconfig() so that the memory
+	/// usage reported after LZMA_MEMLIMIT_ERROR covers the Block that
+	/// could not be started, not only the memory that is already
+	/// allocated. Otherwise raising the limit to the reported value
+	/// would not allow decoding to continue.
+	uint64_t mem_pending_need;
 
 
 	/// Amount of compressed data in Stream Header + Blocks that have
@@ -725,6 +744,10 @@ read_output_and_wait(struct lzma_stream_coder *coder,
 			// (that can be either created or an existing one
 			// reused).
 			//
+			// memlimit_stop must never be exceeded, so the
+			// effective limit is the minimum of the threading
+			// limit and the hard stop limit.
+			//
 			// NOTE: This is checked after reading the output
 			// above because reading the output can free a slot in
 			// the output queue and also reduce active memusage.
@@ -732,7 +755,8 @@ read_output_and_wait(struct lzma_stream_coder *coder,
 			// NOTE: If output queue is empty, then input will
 			// always be possible.
 			if (input_is_possible != NULL
-					&& coder->memlimit_threading
+					&& my_min(coder->memlimit_threading,
+						coder->memlimit_stop)
 						- coder->mem_in_use
 						- coder->outq.mem_in_use
 						>= coder->mem_next_block
@@ -1196,6 +1220,11 @@ stream_decode_mt(void *coder_ptr, const lzma_allocator *allocator,
 			break;
 		}
 
+		// Until SEQ_BLOCK_INIT decides whether threaded or direct
+		// mode is usable, the filter chain requirement is all we
+		// know. It is also the amount needed in direct mode.
+		coder->mem_pending_need = coder->mem_next_filters;
+
 		coder->sequence = SEQ_BLOCK_INIT;
 		FALLTHROUGH;
 	}
@@ -1207,6 +1236,11 @@ stream_decode_mt(void *coder_ptr, const lzma_allocator *allocator,
 		// This needs to be the first thing in SEQ_BLOCK_INIT
 		// to make it possible to restart decoding after increasing
 		// memlimit_stop with lzma_memlimit_set().
+		//
+		// Only the filter chain is checked here. The direct mode
+		// doesn't allocate per-Block input or output buffers, so the
+		// filter chain memory is the only additional memory that
+		// decoding this Block requires in direct mode.
 		if (coder->mem_next_filters > coder->memlimit_stop) {
 			// Flush pending output before returning
 			// LZMA_MEMLIMIT_ERROR. If the application doesn't
@@ -1260,11 +1294,25 @@ stream_decode_mt(void *coder_ptr, const lzma_allocator *allocator,
 		coder->mem_next_block = coder->mem_next_filters + mem_buffers;
 
 		// If this alone would exceed memlimit_threading, then we must
-		// use the single-threaded direct mode.
-		if (coder->mem_next_block > coder->memlimit_threading) {
+		// use the single-threaded direct mode. memlimit_stop must be
+		// taken into account too: it cannot be raised via
+		// memlimit_threading and, unlike the filter chain check
+		// above, the threaded-mode buffers count as well. The total
+		// memory usage must never exceed memlimit_stop.
+		const uint64_t effective_threading_limit = my_min(
+				coder->memlimit_threading,
+				coder->memlimit_stop);
+		if (coder->mem_next_block > effective_threading_limit) {
 			coder->sequence = SEQ_BLOCK_DIRECT_INIT;
 			break;
 		}
+
+		// The full requirement of this Block is now known. Reporting
+		// it (in addition to the already allocated memory) from
+		// stream_decoder_mt_memconfig() makes the memory limit
+		// contract hold: setting the limit to the value reported via
+		// lzma_memusage() is enough to start (or continue) decoding.
+		coder->mem_pending_need = coder->mem_next_block;
 
 		// Use the threaded mode. Free the direct mode decoder in
 		// case it has been initialized.
@@ -1353,7 +1401,16 @@ stream_decode_mt(void *coder_ptr, const lzma_allocator *allocator,
 		// The maximum amount of memory that can be held by other
 		// threads and cached buffers while allowing us to start
 		// decoding the next Block.
-		const uint64_t mem_max = coder->memlimit_threading
+		//
+		// memlimit_stop must be respected too: the total amount of
+		// allocated memory must never exceed it. Using the minimum
+		// of the two limits here keeps both contracts, and caches
+		// that push the total over the limit are freed below so that
+		// decoding can continue (in direct mode if needed).
+		const uint64_t effective_threading_limit = my_min(
+				coder->memlimit_threading,
+				coder->memlimit_stop);
+		const uint64_t mem_max = effective_threading_limit
 				- coder->mem_next_block;
 
 		// If the existing allocations are so large that starting
@@ -1481,6 +1538,10 @@ stream_decode_mt(void *coder_ptr, const lzma_allocator *allocator,
 			mythread_cond_signal(&coder->thr->cond);
 		}
 
+		// The Block is running now; there is no Block waiting to be
+		// initialized until the next Block Header has been parsed.
+		coder->mem_pending_need = 0;
+
 		// Enable output from the thread that holds the oldest output
 		// buffer in the output queue (if such a thread exists).
 		mythread_sync(coder->mutex) {
@@ -1602,6 +1663,10 @@ stream_decode_mt(void *coder_ptr, const lzma_allocator *allocator,
 
 		// Make the memory usage visible to _memconfig().
 		coder->mem_direct_mode = coder->mem_next_filters;
+
+		// The filter chain is now allocated; the pending requirement
+		// is covered by mem_direct_mode in the accounting.
+		coder->mem_pending_need = 0;
 
 		coder->sequence = SEQ_BLOCK_DIRECT_RUN;
 		FALLTHROUGH;
@@ -1811,27 +1876,32 @@ stream_decoder_mt_memconfig(void *coder_ptr, uint64_t *memusage,
 	// NOTE: This function gets/sets memlimit_stop. For now,
 	// memlimit_threading cannot be modified after initialization.
 	//
-	// *memusage will include cached memory too. Excluding cached memory
-	// would be misleading and it wouldn't help the applications to
-	// know how much memory is actually needed to decompress the file
-	// because the higher the number of threads and the memlimits are
-	// the more memory the decoder may use.
+	// *memusage reports the memory that is currently allocated, including
+	// cached buffers (excluding caches from the report would be
+	// misleading: the higher the number of threads and the limits are,
+	// the more memory the decoder may use). If a Block Header has already
+	// been parsed but the Block itself cannot be initialized yet, the
+	// memory required to decode that Block is included as well. This way
+	// the reported value is a sufficient limit: setting memlimit_stop to
+	// exactly *memusage with lzma_memlimit_set() always lets decoding
+	// continue to LZMA_STREAM_END.
 	//
-	// Setting a new limit includes the cached memory too and too low
-	// limits will be rejected. Alternative could be to free the cached
-	// memory immediately if that helps to bring the limit down but
-	// the current way is the simplest. It's unlikely that limit needs
-	// to be lowered in the middle of a file anyway; the typical reason
-	// to want a new limit is to increase after LZMA_MEMLIMIT_ERROR
-	// and even such use isn't common.
+	// When the limit is lowered, cached memory that no longer fits is
+	// freed instead of rejecting the new limit. This keeps the limit
+	// query and the actual accounting consistent after reinitializing
+	// the decoder with a lower limit too.
 	struct lzma_stream_coder *coder = coder_ptr;
+	const lzma_allocator *allocator = coder->allocator;
 
+	uint64_t allocated = 0;
 	mythread_sync(coder->mutex) {
-		*memusage = coder->mem_direct_mode
+		allocated = coder->mem_direct_mode
 				+ coder->mem_in_use
 				+ coder->mem_cached
 				+ coder->outq.mem_allocated;
 	}
+
+	*memusage = my_max(allocated, coder->mem_pending_need);
 
 	// If no filter chains are allocated, *memusage may be zero.
 	// Always return at least LZMA_MEMUSAGE_BASE.
@@ -1841,10 +1911,91 @@ stream_decoder_mt_memconfig(void *coder_ptr, uint64_t *memusage,
 	*old_memlimit = coder->memlimit_stop;
 
 	if (new_memlimit != 0) {
-		if (new_memlimit < *memusage)
+		// Memory that is actively in use cannot be freed; only the
+		// cached Block decoders and output buffers can.
+		uint64_t in_use = 0;
+		mythread_sync(coder->mutex) {
+			in_use = coder->mem_direct_mode
+					+ coder->mem_in_use
+					+ coder->outq.mem_in_use;
+		}
+
+		// A Block whose Header has already been parsed cannot be
+		// decoded without mem_pending_need bytes either. Rejecting a
+		// limit below that keeps the documented contract: the value
+		// reported by lzma_memusage() is always an acceptable limit,
+		// and raising the limit to the reported requirement lets
+		// decoding continue instead of failing again immediately.
+		const uint64_t floor = my_max(in_use, coder->mem_pending_need);
+
+		if (new_memlimit < floor)
 			return LZMA_MEMLIMIT_ERROR;
 
+		// Recalculate the total now; some of it may already have been
+		// freed by an earlier call while the limit stayed the same.
+		uint64_t total = 0;
+		mythread_sync(coder->mutex) {
+			total = coder->mem_direct_mode
+					+ coder->mem_in_use
+					+ coder->mem_cached
+					+ coder->outq.mem_allocated;
+		}
+
+		// First free cached output buffers that don't fit. If a Block
+		// is waiting and the new limit is enough for it, keep one
+		// correctly sized buffer to avoid freeing and immediately
+		// reallocating it when the Block gets started.
+		if (total > new_memlimit) {
+			const bool keep_one = coder->mem_pending_need != 0
+					&& coder->mem_next_block <= new_memlimit;
+			if (keep_one) {
+				lzma_outq_clear_cache2(&coder->outq, allocator,
+						coder->block_options
+							.uncompressed_size);
+			} else {
+				lzma_outq_clear_cache(&coder->outq, allocator);
+			}
+		}
+
+		// Then free cached Block decoders while the total stays over
+		// the new limit. The stack of free threads is ordered with the
+		// most recently used thread first, so free from the tail: the
+		// first cached decoder, which is the most likely to be reusable
+		// for the next Block, survives as long as possible.
+		//
+		// The threads stay linked on the free stack (only their Block
+		// decoder is released and mem_filters zeroed), so get_thread()
+		// can still reuse them once a new Block is started.
+		mythread_sync(coder->mutex) {
+			while (coder->mem_direct_mode + coder->mem_in_use
+					+ coder->mem_cached
+					+ coder->outq.mem_allocated
+					> new_memlimit) {
+				// Find the last free thread that still holds
+				// a Block decoder.
+				struct worker_thread *victim = NULL;
+				for (struct worker_thread *t = coder->threads_free;
+						t != NULL; t = t->next) {
+					if (t->mem_filters != 0)
+						victim = t;
+				}
+
+				if (victim == NULL)
+					break;
+
+				lzma_next_end(&victim->block_decoder, allocator);
+				coder->mem_cached -= victim->mem_filters;
+				victim->mem_filters = 0;
+			}
+		}
+
 		coder->memlimit_stop = new_memlimit;
+
+		// memlimit_threading is intentionally left untouched. The
+		// effective threading limit is always my_min(memlimit_threading,
+		// memlimit_stop) at every use site, so raising memlimit_stop
+		// again restores the original threading behavior without the
+		// decoder having silently switched to direct mode in between.
 	}
 
 	return LZMA_OK;
@@ -1898,6 +2049,10 @@ stream_decoder_mt_init(lzma_next_coder *next, const lzma_allocator *allocator,
 
 		next->coder = coder;
 
+		// The allocator must not change before lzma_end(), so it is
+		// safe to cache the pointer for stream_decoder_mt_memconfig().
+		coder->allocator = allocator;
+
 		if (mythread_mutex_init(&coder->mutex)) {
 			lzma_free(coder, allocator);
 			return LZMA_MEM_ERROR;
@@ -1931,6 +2086,15 @@ stream_decoder_mt_init(lzma_next_coder *next, const lzma_allocator *allocator,
 	// of a previous Stream.
 	lzma_filters_free(coder->filters, allocator);
 
+	// Free the direct mode decoder and the cached output buffers too.
+	// Reinitializing the decoder starts the memory accounting from
+	// scratch; leaving these allocations alive would hide them from the
+	// new limits (a lower memlimit_stop could otherwise be exceeded by
+	// memory that no accounting counter referenced anymore).
+	lzma_next_end(&coder->block_decoder, allocator);
+	coder->mem_direct_mode = 0;
+	lzma_outq_clear_cache(&coder->outq, allocator);
+
 	// By allocating threads from scratch we can start memory-usage
 	// accounting from scratch, too. Changes in filter and block sizes may
 	// affect number of threads.
@@ -1942,8 +2106,8 @@ stream_decoder_mt_init(lzma_next_coder *next, const lzma_allocator *allocator,
 	// threads and some of the allocations from the first file would not
 	// get freed unless memlimit_threading forces us to clear caches).
 	//
-	// NOTE: The direct mode decoder isn't freed here if one exists.
-	// It will be reused or freed as needed in the main loop.
+	// NOTE: The direct mode decoder and the cached output buffers were
+	// freed above so that no memory stays invisible to the new limits.
 	threads_end(coder, allocator);
 
 	// All memusage counters start at 0 (including mem_direct_mode).
@@ -1955,6 +2119,7 @@ stream_decoder_mt_init(lzma_next_coder *next, const lzma_allocator *allocator,
 	coder->mem_in_use = 0;
 	coder->mem_cached = 0;
 	coder->mem_next_block = 0;
+	coder->mem_pending_need = 0;
 
 	coder->progress_in = 0;
 	coder->progress_out = 0;

@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_bcj_exact_size.dir/tests/test_bcj_exact_size.c.o -o tests_bin/test_bcj_exact_size  liblzma.a 

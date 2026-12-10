@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_filter_str.dir/tests/test_filter_str.c.o -o tests_bin/test_filter_str  liblzma.a 

@@ -1,0 +1,20 @@
+test_bcj_exact_size 9 0.000294992
+test_block_header 9 0.000294426
+test_check 9 0.000720301
+test_filter_flags 9 0.000332316
+test_filter_str 9 0.000314628
+test_hardware 9 0.000299815
+test_index 9 0.000205973
+test_index_hash 9 0.000390571
+test_lzip_decoder 9 0.000424506
+test_memlimit 26 0.00313171
+test_stream_flags 9 0.000380011
+test_vli 9 0.000349137
+test_microlzma 9 0.00291184
+test_scripts.sh 9 0.0180688
+test_suffix.sh 9 0.288312
+test_compress_generated_abc 9 0.912319
+test_compress_generated_text 9 0.804839
+test_compress_generated_random 9 0.19973
+test_files.sh 9 0.0162751
+---

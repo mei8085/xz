@@ -1,0 +1,476 @@
+Start testing: Dec 09 17:58 UTC
+----------------------------------------------------------
+1/19 Testing: test_bcj_exact_size
+1/19 Test: test_bcj_exact_size
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_bcj_exact_size"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_bcj_exact_size" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_bcj_exact_size.c ===
+PASS: test_exact_size
+PASS: test_empty_block
+---
+# TOTAL: 2
+# PASS:  2
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_bcj_exact_size" end time: Dec 09 17:58 UTC
+"test_bcj_exact_size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/19 Testing: test_block_header
+2/19 Test: test_block_header
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_block_header"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_block_header" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_block_header.c ===
+PASS: test_lzma_block_header_size
+PASS: test_lzma_block_header_encode
+PASS: test_lzma_block_header_decode
+---
+# TOTAL: 3
+# PASS:  3
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_block_header" end time: Dec 09 17:58 UTC
+"test_block_header" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/19 Testing: test_check
+3/19 Test: test_check
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_check"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_check" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_check.c ===
+PASS: test_lzma_crc32
+PASS: test_lzma_crc64
+PASS: test_lzma_supported_checks
+PASS: test_lzma_check_size
+PASS: test_lzma_get_check_st
+PASS: test_lzma_get_check_mt
+---
+# TOTAL: 6
+# PASS:  6
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_check" end time: Dec 09 17:58 UTC
+"test_check" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/19 Testing: test_filter_flags
+4/19 Test: test_filter_flags
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_filter_flags"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_filter_flags" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_filter_flags.c ===
+PASS: test_lzma_filter_flags_size
+PASS: test_lzma_filter_flags_encode
+PASS: test_lzma_filter_flags_decode
+---
+# TOTAL: 3
+# PASS:  3
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_filter_flags" end time: Dec 09 17:58 UTC
+"test_filter_flags" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/19 Testing: test_filter_str
+5/19 Test: test_filter_str
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_filter_str"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_filter_str" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_filter_str.c ===
+PASS: test_lzma_str_to_filters
+PASS: test_lzma_str_from_filters
+PASS: test_lzma_str_list_filters
+---
+# TOTAL: 3
+# PASS:  3
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_filter_str" end time: Dec 09 17:58 UTC
+"test_filter_str" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/19 Testing: test_hardware
+6/19 Test: test_hardware
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_hardware"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_hardware" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_hardware.c ===
+PASS: test_lzma_physmem
+PASS: test_lzma_cputhreads
+---
+# TOTAL: 2
+# PASS:  2
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_hardware" end time: Dec 09 17:58 UTC
+"test_hardware" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/19 Testing: test_index
+7/19 Test: test_index
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_index"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_index" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_index.c ===
+PASS: test_lzma_index_memusage
+PASS: test_lzma_index_memused
+PASS: test_lzma_index_append
+PASS: test_lzma_index_stream_flags
+PASS: test_lzma_index_checks
+PASS: test_lzma_index_stream_padding
+PASS: test_lzma_index_stream_count
+PASS: test_lzma_index_block_count
+PASS: test_lzma_index_size
+PASS: test_lzma_index_stream_size
+PASS: test_lzma_index_total_size
+PASS: test_lzma_index_file_size
+PASS: test_lzma_index_uncompressed_size
+PASS: test_lzma_index_iter_init
+PASS: test_lzma_index_iter_rewind
+PASS: test_lzma_index_iter_next
+PASS: test_lzma_index_iter_locate
+PASS: test_lzma_index_cat
+PASS: test_lzma_index_dup
+PASS: test_lzma_index_encoder
+PASS: test_lzma_index_decoder
+PASS: test_lzma_index_buffer_encode
+PASS: test_lzma_index_buffer_decode
+---
+# TOTAL: 23
+# PASS:  23
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_index" end time: Dec 09 17:58 UTC
+"test_index" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/19 Testing: test_index_hash
+8/19 Test: test_index_hash
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_index_hash"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_index_hash" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_index_hash.c ===
+PASS: test_lzma_index_hash_init
+PASS: test_lzma_index_hash_append
+PASS: test_lzma_index_hash_decode
+PASS: test_lzma_index_hash_size
+---
+# TOTAL: 4
+# PASS:  4
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_index_hash" end time: Dec 09 17:58 UTC
+"test_index_hash" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/19 Testing: test_lzip_decoder
+9/19 Test: test_lzip_decoder
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_lzip_decoder"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_lzip_decoder" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_lzip_decoder.c ===
+PASS: test_options
+PASS: test_v0_decode
+PASS: test_v1_decode
+PASS: test_v0_trailing
+PASS: test_v1_trailing
+PASS: test_concatenated
+PASS: test_crc
+PASS: test_invalid_magic_bytes
+PASS: test_invalid_version
+PASS: test_invalid_dictionary_size
+PASS: test_invalid_uncomp_size
+PASS: test_invalid_member_size
+PASS: test_invalid_memlimit
+---
+# TOTAL: 13
+# PASS:  13
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_lzip_decoder" end time: Dec 09 17:58 UTC
+"test_lzip_decoder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/19 Testing: test_memlimit
+10/19 Test: test_memlimit
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_memlimit"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_memlimit" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_memlimit.c ===
+PASS: test_memlimit_stream_decoder
+PASS: test_memlimit_stream_decoder_mt
+PASS: test_memlimit_alone_decoder
+PASS: test_memlimit_auto_decoder
+PASS: test_memlimit_stream_decoder_reinit
+PASS: test_memlimit_stream_decoder_mt_reinit
+PASS: test_memlimit_stream_decoder_mt_continue
+PASS: test_memlimit_stream_decoder_mt_lower_and_continue
+---
+# TOTAL: 8
+# PASS:  8
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"test_memlimit" end time: Dec 09 17:58 UTC
+"test_memlimit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/19 Testing: test_stream_flags
+11/19 Test: test_stream_flags
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_stream_flags"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_stream_flags" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_stream_flags.c ===
+PASS: test_lzma_stream_header_encode
+PASS: test_lzma_stream_footer_encode
+PASS: test_lzma_stream_header_decode
+PASS: test_lzma_stream_footer_decode
+PASS: test_lzma_stream_flags_compare
+---
+# TOTAL: 5
+# PASS:  5
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_stream_flags" end time: Dec 09 17:58 UTC
+"test_stream_flags" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/19 Testing: test_vli
+12/19 Test: test_vli
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_vli"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_vli" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_vli.c ===
+PASS: test_lzma_vli_size
+PASS: test_lzma_vli_encode
+PASS: test_lzma_vli_decode
+---
+# TOTAL: 3
+# PASS:  3
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_vli" end time: Dec 09 17:58 UTC
+"test_vli" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/19 Testing: test_microlzma
+13/19 Test: test_microlzma
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/tests_bin/test_microlzma"
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build
+"test_microlzma" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+=== test_microlzma.c ===
+PASS: test_encode_options
+PASS: test_encode_basic
+PASS: test_encode_small_out
+PASS: test_encode_actions
+PASS: test_decode_options
+PASS: test_decode_uncomp_size_is_exact
+PASS: test_decode_uncomp_size_wrong
+PASS: test_decode_comp_size_wrong
+PASS: test_decode_bad_lzma_properties
+---
+# TOTAL: 9
+# PASS:  9
+# SKIP:  0
+# FAIL:  0
+# ERROR: 0
+=== END ===
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_microlzma" end time: Dec 09 17:58 UTC
+"test_microlzma" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/19 Testing: test_scripts.sh
+14/19 Test: test_scripts.sh
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/tests/test_scripts.sh" ".."
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/test_scripts
+"test_scripts.sh" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"test_scripts.sh" end time: Dec 09 17:58 UTC
+"test_scripts.sh" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/19 Testing: test_suffix.sh
+15/19 Test: test_suffix.sh
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/tests/test_suffix.sh" ".."
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/test_suffix
+"test_suffix.sh" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   2.59 sec
+----------------------------------------------------------
+Test Passed.
+"test_suffix.sh" end time: Dec 09 17:58 UTC
+"test_suffix.sh" time elapsed: 00:00:02
+----------------------------------------------------------
+
+16/19 Testing: test_compress_generated_abc
+16/19 Test: test_compress_generated_abc
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/tests/test_compress.sh" "compress_generated_abc" ".."
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/test_compress
+"test_compress_generated_abc" start time: Dec 09 17:58 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   8.21 sec
+----------------------------------------------------------
+Test Passed.
+"test_compress_generated_abc" end time: Dec 09 17:59 UTC
+"test_compress_generated_abc" time elapsed: 00:00:08
+----------------------------------------------------------
+
+17/19 Testing: test_compress_generated_text
+17/19 Test: test_compress_generated_text
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/tests/test_compress.sh" "compress_generated_text" ".."
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/test_compress
+"test_compress_generated_text" start time: Dec 09 17:59 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   7.24 sec
+----------------------------------------------------------
+Test Passed.
+"test_compress_generated_text" end time: Dec 09 17:59 UTC
+"test_compress_generated_text" time elapsed: 00:00:07
+----------------------------------------------------------
+
+18/19 Testing: test_compress_generated_random
+18/19 Test: test_compress_generated_random
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/tests/test_compress.sh" "compress_generated_random" ".."
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/test_compress
+"test_compress_generated_random" start time: Dec 09 17:59 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   1.80 sec
+----------------------------------------------------------
+Test Passed.
+"test_compress_generated_random" end time: Dec 09 17:59 UTC
+"test_compress_generated_random" time elapsed: 00:00:01
+----------------------------------------------------------
+
+19/19 Testing: test_files.sh
+19/19 Test: test_files.sh
+Command: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/tests/test_files.sh" ".."
+Directory: /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/test_files
+"test_files.sh" start time: Dec 09 17:59 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"test_files.sh" end time: Dec 09 17:59 UTC
+"test_files.sh" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 09 17:59 UTC

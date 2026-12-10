@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_index_hash.dir/tests/test_index_hash.c.o -o tests_bin/test_index_hash  liblzma.a 

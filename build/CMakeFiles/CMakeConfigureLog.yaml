@@ -1,0 +1,2912 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:233 (message)"
+      - "CMakeLists.txt:131 (project)"
+    message: |
+      The system is: Linux - 6.8.0-155-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:131 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/3.28.3/CompilerIdC/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:131 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-lq56Gn"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-lq56Gn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-lq56Gn'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9d579/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_9d579.dir/build.make CMakeFiles/cmTC_9d579.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-lq56Gn'
+        Building C object CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9d579.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_9d579.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /srv/fb2/tmp/u02l-fb/ccomkHGL.s
+        GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9d579.dir/'
+         as -v --64 -o CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o /srv/fb2/tmp/u02l-fb/ccomkHGL.s
+        GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_9d579
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9d579.dir/link.txt --verbose=1
+        /usr/bin/cc  -v CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o -o cmTC_9d579 
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9d579' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9d579.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/srv/fb2/tmp/u02l-fb/ccwavDbd.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_9d579 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9d579' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9d579.'
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-lq56Gn'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:131 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:131 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-lq56Gn']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9d579/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_9d579.dir/build.make CMakeFiles/cmTC_9d579.dir/build]
+        ignore line: [gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-lq56Gn']
+        ignore line: [Building C object CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9d579.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_9d579.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /srv/fb2/tmp/u02l-fb/ccomkHGL.s]
+        ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9d579.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o /srv/fb2/tmp/u02l-fb/ccomkHGL.s]
+        ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_9d579]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9d579.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o -o cmTC_9d579 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9d579' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9d579.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/srv/fb2/tmp/u02l-fb/ccwavDbd.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_9d579 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/srv/fb2/tmp/u02l-fb/ccwavDbd.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_9d579] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_9d579.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:270 (check_symbol_exists)"
+    checks:
+      - "Looking for __i386__"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "ASM_I386_DEFAULT"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_416cf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_416cf.dir/build.make CMakeFiles/cmTC_416cf.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ'
+        Building C object CMakeFiles/cmTC_416cf.dir/CheckSymbolExists.c.o
+        /usr/bin/cc   -std=gnu11 -o CMakeFiles/cmTC_416cf.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ/CheckSymbolExists.c
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ/CheckSymbolExists.c: In function ‘main’:
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ/CheckSymbolExists.c:7:19: error: ‘__i386__’ undeclared (first use in this function)
+            7 |   return ((int*)(&__i386__))[argc];
+              |                   ^~~~~~~~
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ/CheckSymbolExists.c:7:19: note: each undeclared identifier is reported only once for each function it appears in
+        gmake[1]: *** [CMakeFiles/cmTC_416cf.dir/build.make:78: CMakeFiles/cmTC_416cf.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-FwUQVQ'
+        gmake: *** [Makefile:127: cmTC_416cf/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/tuklib_large_file_support.cmake:31 (check_c_source_compiles)"
+      - "CMakeLists.txt:295 (tuklib_large_file_support)"
+    checks:
+      - "Performing Test TUKLIB_LARGE_FILE_SUPPORT_BY_DEFAULT"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-va8YCo"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-va8YCo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "TUKLIB_LARGE_FILE_SUPPORT_BY_DEFAULT"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-va8YCo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d9643/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d9643.dir/build.make CMakeFiles/cmTC_d9643.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-va8YCo'
+        Building C object CMakeFiles/cmTC_d9643.dir/src.c.o
+        /usr/bin/cc -DTUKLIB_LARGE_FILE_SUPPORT_BY_DEFAULT -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_d9643.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-va8YCo/src.c
+        Linking C executable cmTC_d9643
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d9643.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_d9643.dir/src.c.o -o cmTC_d9643 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-va8YCo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/tuklib_integer.cmake:92 (check_c_source_compiles)"
+      - "CMakeLists.txt:298 (tuklib_integer)"
+    checks:
+      - "Performing Test HAVE___BUILTIN_BSWAPXX"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-jAxKLK"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-jAxKLK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE___BUILTIN_BSWAPXX"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-jAxKLK'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_75b40/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_75b40.dir/build.make CMakeFiles/cmTC_75b40.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-jAxKLK'
+        Building C object CMakeFiles/cmTC_75b40.dir/src.c.o
+        /usr/bin/cc -DHAVE___BUILTIN_BSWAPXX -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_75b40.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-jAxKLK/src.c
+        Linking C executable cmTC_75b40
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_75b40.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_75b40.dir/src.c.o -o cmTC_75b40 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-jAxKLK'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/tuklib_integer.cmake:284 (check_c_source_compiles)"
+      - "CMakeLists.txt:298 (tuklib_integer)"
+    checks:
+      - "Performing Test HAVE___BUILTIN_ASSUME_ALIGNED"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-osi7nZ"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-osi7nZ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE___BUILTIN_ASSUME_ALIGNED"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-osi7nZ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_47577/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_47577.dir/build.make CMakeFiles/cmTC_47577.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-osi7nZ'
+        Building C object CMakeFiles/cmTC_47577.dir/src.c.o
+        /usr/bin/cc -DHAVE___BUILTIN_ASSUME_ALIGNED -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_47577.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-osi7nZ/src.c
+        Linking C executable cmTC_47577
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_47577.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_47577.dir/src.c.o -o cmTC_47577 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-osi7nZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:311 (check_symbol_exists)"
+    checks:
+      - "Looking for clock_gettime"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-kjlKTd"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-kjlKTd"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_CLOCK_GETTIME"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-kjlKTd'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_89aa4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_89aa4.dir/build.make CMakeFiles/cmTC_89aa4.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-kjlKTd'
+        Building C object CMakeFiles/cmTC_89aa4.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_89aa4.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-kjlKTd/CheckSymbolExists.c
+        Linking C executable cmTC_89aa4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_89aa4.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_89aa4.dir/CheckSymbolExists.c.o -o cmTC_89aa4 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-kjlKTd'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:334 (check_symbol_exists)"
+    checks:
+      - "Looking for CLOCK_MONOTONIC"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MdClr3"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MdClr3"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_CLOCK_MONOTONIC"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MdClr3'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2be69/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2be69.dir/build.make CMakeFiles/cmTC_2be69.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MdClr3'
+        Building C object CMakeFiles/cmTC_2be69.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_2be69.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MdClr3/CheckSymbolExists.c
+        Linking C executable cmTC_2be69
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2be69.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_2be69.dir/CheckSymbolExists.c.o -o cmTC_2be69 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MdClr3'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindIntl.cmake:110 (check_c_source_compiles)"
+      - "CMakeLists.txt:342 (find_package)"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-ULqwkj"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-ULqwkj"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "Intl_IS_BUILT_IN"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-ULqwkj'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4d56f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4d56f.dir/build.make CMakeFiles/cmTC_4d56f.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-ULqwkj'
+        Building C object CMakeFiles/cmTC_4d56f.dir/src.c.o
+        /usr/bin/cc -DIntl_IS_BUILT_IN  -std=gnu11 -o CMakeFiles/cmTC_4d56f.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-ULqwkj/src.c
+        Linking C executable cmTC_4d56f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4d56f.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_4d56f.dir/src.c.o -o cmTC_4d56f 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-ULqwkj'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wall"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XyVh7l"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XyVh7l"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wall"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XyVh7l'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_07bfc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_07bfc.dir/build.make CMakeFiles/cmTC_07bfc.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XyVh7l'
+        Building C object CMakeFiles/cmTC_07bfc.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wall -Wall -o CMakeFiles/cmTC_07bfc.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XyVh7l/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_07bfc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_07bfc.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_07bfc.dir/src.c.o -o cmTC_07bfc 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XyVh7l'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wextra"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-x5QxSi"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-x5QxSi"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wextra"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-x5QxSi'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_371de/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_371de.dir/build.make CMakeFiles/cmTC_371de.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-x5QxSi'
+        Building C object CMakeFiles/cmTC_371de.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wextra -Wextra -o CMakeFiles/cmTC_371de.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-x5QxSi/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_371de
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_371de.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_371de.dir/src.c.o -o cmTC_371de 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-x5QxSi'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wvla"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIYjOV"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIYjOV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wvla"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIYjOV'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d0c0e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d0c0e.dir/build.make CMakeFiles/cmTC_d0c0e.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIYjOV'
+        Building C object CMakeFiles/cmTC_d0c0e.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wvla -Wvla -o CMakeFiles/cmTC_d0c0e.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIYjOV/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_d0c0e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d0c0e.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_d0c0e.dir/src.c.o -o cmTC_d0c0e 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIYjOV'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wformat_2"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-c3FnaR"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-c3FnaR"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wformat_2"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-c3FnaR'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0d9ba/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0d9ba.dir/build.make CMakeFiles/cmTC_0d9ba.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-c3FnaR'
+        Building C object CMakeFiles/cmTC_0d9ba.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wformat_2 -Wformat=2 -o CMakeFiles/cmTC_0d9ba.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-c3FnaR/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_0d9ba
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0d9ba.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_0d9ba.dir/src.c.o -o cmTC_0d9ba 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-c3FnaR'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Winit-self"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-fPM7Y4"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-fPM7Y4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Winit-self"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-fPM7Y4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_917f5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_917f5.dir/build.make CMakeFiles/cmTC_917f5.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-fPM7Y4'
+        Building C object CMakeFiles/cmTC_917f5.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Winit-self -Winit-self -o CMakeFiles/cmTC_917f5.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-fPM7Y4/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_917f5
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_917f5.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_917f5.dir/src.c.o -o cmTC_917f5 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-fPM7Y4'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wmissing-include-dirs"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIAHqs"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIAHqs"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wmissing-include-dirs"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIAHqs'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_94942/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_94942.dir/build.make CMakeFiles/cmTC_94942.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIAHqs'
+        Building C object CMakeFiles/cmTC_94942.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wmissing-include-dirs -Wmissing-include-dirs -o CMakeFiles/cmTC_94942.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIAHqs/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_94942
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_94942.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_94942.dir/src.c.o -o cmTC_94942 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIAHqs'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wshift-overflow_2"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-B72whI"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-B72whI"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wshift-overflow_2"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-B72whI'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_be1cc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_be1cc.dir/build.make CMakeFiles/cmTC_be1cc.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-B72whI'
+        Building C object CMakeFiles/cmTC_be1cc.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wshift-overflow_2 -Wshift-overflow=2 -o CMakeFiles/cmTC_be1cc.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-B72whI/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_be1cc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_be1cc.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_be1cc.dir/src.c.o -o cmTC_be1cc 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-B72whI'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wstrict-overflow_3"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9EuygY"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9EuygY"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wstrict-overflow_3"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9EuygY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e805d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e805d.dir/build.make CMakeFiles/cmTC_e805d.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9EuygY'
+        Building C object CMakeFiles/cmTC_e805d.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wstrict-overflow_3 -Wstrict-overflow=3 -o CMakeFiles/cmTC_e805d.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9EuygY/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_e805d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e805d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_e805d.dir/src.c.o -o cmTC_e805d 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9EuygY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Walloc-zero"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-OtspLo"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-OtspLo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Walloc-zero"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-OtspLo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c163d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c163d.dir/build.make CMakeFiles/cmTC_c163d.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-OtspLo'
+        Building C object CMakeFiles/cmTC_c163d.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Walloc-zero -Walloc-zero -o CMakeFiles/cmTC_c163d.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-OtspLo/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_c163d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c163d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_c163d.dir/src.c.o -o cmTC_c163d 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-OtspLo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wduplicated-cond"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7EyzqO"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7EyzqO"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wduplicated-cond"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7EyzqO'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_89ff3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_89ff3.dir/build.make CMakeFiles/cmTC_89ff3.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7EyzqO'
+        Building C object CMakeFiles/cmTC_89ff3.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wduplicated-cond -Wduplicated-cond -o CMakeFiles/cmTC_89ff3.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7EyzqO/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_89ff3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_89ff3.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_89ff3.dir/src.c.o -o cmTC_89ff3 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7EyzqO'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wfloat-equal"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-LZAJMU"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-LZAJMU"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wfloat-equal"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-LZAJMU'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a527e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a527e.dir/build.make CMakeFiles/cmTC_a527e.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-LZAJMU'
+        Building C object CMakeFiles/cmTC_a527e.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wfloat-equal -Wfloat-equal -o CMakeFiles/cmTC_a527e.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-LZAJMU/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_a527e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a527e.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_a527e.dir/src.c.o -o cmTC_a527e 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-LZAJMU'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wundef"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-seRPVj"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-seRPVj"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wundef"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-seRPVj'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cf453/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cf453.dir/build.make CMakeFiles/cmTC_cf453.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-seRPVj'
+        Building C object CMakeFiles/cmTC_cf453.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wundef -Wundef -o CMakeFiles/cmTC_cf453.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-seRPVj/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_cf453
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cf453.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_cf453.dir/src.c.o -o cmTC_cf453 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-seRPVj'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wshadow"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9pGCZC"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9pGCZC"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wshadow"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9pGCZC'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_69791/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_69791.dir/build.make CMakeFiles/cmTC_69791.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9pGCZC'
+        Building C object CMakeFiles/cmTC_69791.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wshadow -Wshadow -o CMakeFiles/cmTC_69791.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9pGCZC/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_69791
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_69791.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_69791.dir/src.c.o -o cmTC_69791 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-9pGCZC'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wpointer-arith"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-CvuivH"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-CvuivH"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wpointer-arith"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-CvuivH'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d6778/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d6778.dir/build.make CMakeFiles/cmTC_d6778.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-CvuivH'
+        Building C object CMakeFiles/cmTC_d6778.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wpointer-arith -Wpointer-arith -o CMakeFiles/cmTC_d6778.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-CvuivH/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_d6778
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d6778.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_d6778.dir/src.c.o -o cmTC_d6778 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-CvuivH'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wbad-function-cast"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-forHHG"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-forHHG"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wbad-function-cast"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-forHHG'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_371c6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_371c6.dir/build.make CMakeFiles/cmTC_371c6.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-forHHG'
+        Building C object CMakeFiles/cmTC_371c6.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wbad-function-cast -Wbad-function-cast -o CMakeFiles/cmTC_371c6.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-forHHG/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_371c6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_371c6.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_371c6.dir/src.c.o -o cmTC_371c6 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-forHHG'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wwrite-strings"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1gegLu"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1gegLu"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wwrite-strings"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1gegLu'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_623b0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_623b0.dir/build.make CMakeFiles/cmTC_623b0.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1gegLu'
+        Building C object CMakeFiles/cmTC_623b0.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wwrite-strings -Wwrite-strings -o CMakeFiles/cmTC_623b0.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1gegLu/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_623b0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_623b0.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_623b0.dir/src.c.o -o cmTC_623b0 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1gegLu'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wdate-time"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-5Bw4MM"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-5Bw4MM"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wdate-time"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-5Bw4MM'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4334b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4334b.dir/build.make CMakeFiles/cmTC_4334b.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-5Bw4MM'
+        Building C object CMakeFiles/cmTC_4334b.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wdate-time -Wdate-time -o CMakeFiles/cmTC_4334b.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-5Bw4MM/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_4334b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4334b.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_4334b.dir/src.c.o -o cmTC_4334b 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-5Bw4MM'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wsign-conversion"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mBkcNo"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mBkcNo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wsign-conversion"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mBkcNo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6bf25/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6bf25.dir/build.make CMakeFiles/cmTC_6bf25.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mBkcNo'
+        Building C object CMakeFiles/cmTC_6bf25.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wsign-conversion -Wsign-conversion -o CMakeFiles/cmTC_6bf25.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mBkcNo/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_6bf25
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6bf25.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_6bf25.dir/src.c.o -o cmTC_6bf25 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mBkcNo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wfloat-conversion"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIoS5H"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIoS5H"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wfloat-conversion"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIoS5H'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2b8ef/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2b8ef.dir/build.make CMakeFiles/cmTC_2b8ef.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIoS5H'
+        Building C object CMakeFiles/cmTC_2b8ef.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wfloat-conversion -Wfloat-conversion -o CMakeFiles/cmTC_2b8ef.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIoS5H/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_2b8ef
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2b8ef.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_2b8ef.dir/src.c.o -o cmTC_2b8ef 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qIoS5H'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wlogical-op"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7y8irX"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7y8irX"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wlogical-op"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7y8irX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_da4af/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_da4af.dir/build.make CMakeFiles/cmTC_da4af.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7y8irX'
+        Building C object CMakeFiles/cmTC_da4af.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wlogical-op -Wlogical-op -o CMakeFiles/cmTC_da4af.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7y8irX/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_da4af
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_da4af.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_da4af.dir/src.c.o -o cmTC_da4af 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-7y8irX'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Waggregate-return"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-8ijJBT"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-8ijJBT"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Waggregate-return"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-8ijJBT'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c0b99/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c0b99.dir/build.make CMakeFiles/cmTC_c0b99.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-8ijJBT'
+        Building C object CMakeFiles/cmTC_c0b99.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Waggregate-return -Waggregate-return -o CMakeFiles/cmTC_c0b99.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-8ijJBT/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_c0b99
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c0b99.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_c0b99.dir/src.c.o -o cmTC_c0b99 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-8ijJBT'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wstrict-prototypes"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-f6SN4M"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-f6SN4M"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wstrict-prototypes"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-f6SN4M'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8e279/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8e279.dir/build.make CMakeFiles/cmTC_8e279.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-f6SN4M'
+        Building C object CMakeFiles/cmTC_8e279.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wstrict-prototypes -Wstrict-prototypes -o CMakeFiles/cmTC_8e279.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-f6SN4M/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_8e279
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8e279.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_8e279.dir/src.c.o -o cmTC_8e279 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-f6SN4M'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wold-style-definition"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-U3Qix1"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-U3Qix1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wold-style-definition"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-U3Qix1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_85129/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_85129.dir/build.make CMakeFiles/cmTC_85129.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-U3Qix1'
+        Building C object CMakeFiles/cmTC_85129.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wold-style-definition -Wold-style-definition -o CMakeFiles/cmTC_85129.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-U3Qix1/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_85129
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_85129.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_85129.dir/src.c.o -o cmTC_85129 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-U3Qix1'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wmissing-prototypes"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qpZovn"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qpZovn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wmissing-prototypes"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qpZovn'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2ca0f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2ca0f.dir/build.make CMakeFiles/cmTC_2ca0f.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qpZovn'
+        Building C object CMakeFiles/cmTC_2ca0f.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wmissing-prototypes -Wmissing-prototypes -o CMakeFiles/cmTC_2ca0f.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qpZovn/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_2ca0f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2ca0f.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_2ca0f.dir/src.c.o -o cmTC_2ca0f 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qpZovn'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wmissing-declarations"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DqLJ5d"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DqLJ5d"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wmissing-declarations"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DqLJ5d'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_32185/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_32185.dir/build.make CMakeFiles/cmTC_32185.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DqLJ5d'
+        Building C object CMakeFiles/cmTC_32185.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wmissing-declarations -Wmissing-declarations -o CMakeFiles/cmTC_32185.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DqLJ5d/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_32185
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_32185.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_32185.dir/src.c.o -o cmTC_32185 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DqLJ5d'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wredundant-decls"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-t8jtY2"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-t8jtY2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wredundant-decls"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-t8jtY2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c9e1e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c9e1e.dir/build.make CMakeFiles/cmTC_c9e1e.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-t8jtY2'
+        Building C object CMakeFiles/cmTC_c9e1e.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wredundant-decls -Wredundant-decls -o CMakeFiles/cmTC_c9e1e.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-t8jtY2/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_c9e1e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c9e1e.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_c9e1e.dir/src.c.o -o cmTC_c9e1e 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-t8jtY2'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wimplicit-fallthrough"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-buALBD"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-buALBD"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wimplicit-fallthrough"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-buALBD'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0c658/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0c658.dir/build.make CMakeFiles/cmTC_0c658.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-buALBD'
+        Building C object CMakeFiles/cmTC_0c658.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wimplicit-fallthrough -Wimplicit-fallthrough -o CMakeFiles/cmTC_0c658.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-buALBD/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_0c658
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0c658.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_0c658.dir/src.c.o -o cmTC_0c658 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-buALBD'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wimplicit-fallthrough_5"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-urDvAi"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-urDvAi"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wimplicit-fallthrough_5"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-urDvAi'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5b934/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5b934.dir/build.make CMakeFiles/cmTC_5b934.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-urDvAi'
+        Building C object CMakeFiles/cmTC_5b934.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wimplicit-fallthrough_5 -Wimplicit-fallthrough=5 -o CMakeFiles/cmTC_5b934.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-urDvAi/src.c
+        <command-line>: warning: ISO C99 requires whitespace after the macro name
+        Linking C executable cmTC_5b934
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5b934.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_5b934.dir/src.c.o -o cmTC_5b934 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-urDvAi'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wc99-compat"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BehH2Q"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BehH2Q"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wc99-compat"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BehH2Q'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4c389/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4c389.dir/build.make CMakeFiles/cmTC_4c389.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BehH2Q'
+        Building C object CMakeFiles/cmTC_4c389.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wc99-compat -Wc99-compat -o CMakeFiles/cmTC_4c389.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BehH2Q/src.c
+        cc: error: unrecognized command-line option '-Wc99-compat'; did you mean '-Wc++-compat'?
+        gmake[1]: *** [CMakeFiles/cmTC_4c389.dir/build.make:78: CMakeFiles/cmTC_4c389.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BehH2Q'
+        gmake: *** [Makefile:127: cmTC_4c389/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wc11-extensions"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mr47qb"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mr47qb"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wc11-extensions"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mr47qb'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c8400/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c8400.dir/build.make CMakeFiles/cmTC_c8400.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mr47qb'
+        Building C object CMakeFiles/cmTC_c8400.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wc11-extensions -Wc11-extensions -o CMakeFiles/cmTC_c8400.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mr47qb/src.c
+        cc: error: unrecognized command-line option '-Wc11-extensions'; did you mean '-Wc++11-extensions'?
+        gmake[1]: *** [CMakeFiles/cmTC_c8400.dir/build.make:78: CMakeFiles/cmTC_c8400.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-mr47qb'
+        gmake: *** [Makefile:127: cmTC_c8400/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wc2x-compat"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-IeDiQI"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-IeDiQI"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wc2x-compat"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-IeDiQI'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_fad27/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_fad27.dir/build.make CMakeFiles/cmTC_fad27.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-IeDiQI'
+        Building C object CMakeFiles/cmTC_fad27.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wc2x-compat -Wc2x-compat -o CMakeFiles/cmTC_fad27.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-IeDiQI/src.c
+        cc: error: unrecognized command-line option '-Wc2x-compat'; did you mean '-Wc++-compat'?
+        gmake[1]: *** [CMakeFiles/cmTC_fad27.dir/build.make:78: CMakeFiles/cmTC_fad27.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-IeDiQI'
+        gmake: *** [Makefile:127: cmTC_fad27/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wc2x-extensions"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-tkSS7N"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-tkSS7N"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wc2x-extensions"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-tkSS7N'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a04c7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a04c7.dir/build.make CMakeFiles/cmTC_a04c7.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-tkSS7N'
+        Building C object CMakeFiles/cmTC_a04c7.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wc2x-extensions -Wc2x-extensions -o CMakeFiles/cmTC_a04c7.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-tkSS7N/src.c
+        cc: error: unrecognized command-line option '-Wc2x-extensions'; did you mean '-Wc++20-extensions'?
+        gmake[1]: *** [CMakeFiles/cmTC_a04c7.dir/build.make:78: CMakeFiles/cmTC_a04c7.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-tkSS7N'
+        gmake: *** [Makefile:127: cmTC_a04c7/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Warray-bounds-pointer-arithmetic"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-2KtUub"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-2KtUub"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Warray-bounds-pointer-arithmetic"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-2KtUub'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5fb67/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5fb67.dir/build.make CMakeFiles/cmTC_5fb67.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-2KtUub'
+        Building C object CMakeFiles/cmTC_5fb67.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Warray-bounds-pointer-arithmetic -Warray-bounds-pointer-arithmetic -o CMakeFiles/cmTC_5fb67.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-2KtUub/src.c
+        cc: error: unrecognized command-line option '-Warray-bounds-pointer-arithmetic'
+        gmake[1]: *** [CMakeFiles/cmTC_5fb67.dir/build.make:78: CMakeFiles/cmTC_5fb67.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-2KtUub'
+        gmake: *** [Makefile:127: cmTC_5fb67/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wassign-enum"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-6wIOc4"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-6wIOc4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wassign-enum"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-6wIOc4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_370da/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_370da.dir/build.make CMakeFiles/cmTC_370da.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-6wIOc4'
+        Building C object CMakeFiles/cmTC_370da.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wassign-enum -Wassign-enum -o CMakeFiles/cmTC_370da.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-6wIOc4/src.c
+        cc: error: unrecognized command-line option '-Wassign-enum'
+        gmake[1]: *** [CMakeFiles/cmTC_370da.dir/build.make:78: CMakeFiles/cmTC_370da.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-6wIOc4'
+        gmake: *** [Makefile:127: cmTC_370da/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wconditional-uninitialized"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1AEXGA"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1AEXGA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wconditional-uninitialized"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1AEXGA'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8d5e5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8d5e5.dir/build.make CMakeFiles/cmTC_8d5e5.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1AEXGA'
+        Building C object CMakeFiles/cmTC_8d5e5.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wconditional-uninitialized -Wconditional-uninitialized -o CMakeFiles/cmTC_8d5e5.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1AEXGA/src.c
+        cc: error: unrecognized command-line option '-Wconditional-uninitialized'; did you mean '-Wno-uninitialized'?
+        gmake[1]: *** [CMakeFiles/cmTC_8d5e5.dir/build.make:78: CMakeFiles/cmTC_8d5e5.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-1AEXGA'
+        gmake: *** [Makefile:127: cmTC_8d5e5/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wdocumentation"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vMXDhB"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vMXDhB"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wdocumentation"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vMXDhB'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ed40e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ed40e.dir/build.make CMakeFiles/cmTC_ed40e.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vMXDhB'
+        Building C object CMakeFiles/cmTC_ed40e.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wdocumentation -Wdocumentation -o CMakeFiles/cmTC_ed40e.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vMXDhB/src.c
+        cc: error: unrecognized command-line option '-Wdocumentation'
+        gmake[1]: *** [CMakeFiles/cmTC_ed40e.dir/build.make:78: CMakeFiles/cmTC_ed40e.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vMXDhB'
+        gmake: *** [Makefile:127: cmTC_ed40e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wduplicate-enum"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-QdvC0z"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-QdvC0z"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wduplicate-enum"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-QdvC0z'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_67242/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_67242.dir/build.make CMakeFiles/cmTC_67242.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-QdvC0z'
+        Building C object CMakeFiles/cmTC_67242.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wduplicate-enum -Wduplicate-enum -o CMakeFiles/cmTC_67242.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-QdvC0z/src.c
+        cc: error: unrecognized command-line option '-Wduplicate-enum'; did you mean '-Wduplicated-cond'?
+        gmake[1]: *** [CMakeFiles/cmTC_67242.dir/build.make:78: CMakeFiles/cmTC_67242.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-QdvC0z'
+        gmake: *** [Makefile:127: cmTC_67242/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wempty-translation-unit"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-veEpYw"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-veEpYw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wempty-translation-unit"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-veEpYw'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b1c0a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b1c0a.dir/build.make CMakeFiles/cmTC_b1c0a.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-veEpYw'
+        Building C object CMakeFiles/cmTC_b1c0a.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wempty-translation-unit -Wempty-translation-unit -o CMakeFiles/cmTC_b1c0a.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-veEpYw/src.c
+        cc: error: unrecognized command-line option '-Wempty-translation-unit'
+        gmake[1]: *** [CMakeFiles/cmTC_b1c0a.dir/build.make:78: CMakeFiles/cmTC_b1c0a.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-veEpYw'
+        gmake: *** [Makefile:127: cmTC_b1c0a/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wextra-semi-stmt"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-zfwZx8"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-zfwZx8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wextra-semi-stmt"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-zfwZx8'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_344bf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_344bf.dir/build.make CMakeFiles/cmTC_344bf.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-zfwZx8'
+        Building C object CMakeFiles/cmTC_344bf.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wextra-semi-stmt -Wextra-semi-stmt -o CMakeFiles/cmTC_344bf.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-zfwZx8/src.c
+        cc: error: unrecognized command-line option '-Wextra-semi-stmt'; did you mean '-Wextra-semi'?
+        gmake[1]: *** [CMakeFiles/cmTC_344bf.dir/build.make:78: CMakeFiles/cmTC_344bf.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-zfwZx8'
+        gmake: *** [Makefile:127: cmTC_344bf/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wflexible-array-extensions"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-WfOKRX"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-WfOKRX"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wflexible-array-extensions"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-WfOKRX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5d55b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5d55b.dir/build.make CMakeFiles/cmTC_5d55b.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-WfOKRX'
+        Building C object CMakeFiles/cmTC_5d55b.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wflexible-array-extensions -Wflexible-array-extensions -o CMakeFiles/cmTC_5d55b.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-WfOKRX/src.c
+        cc: error: unrecognized command-line option '-Wflexible-array-extensions'
+        gmake[1]: *** [CMakeFiles/cmTC_5d55b.dir/build.make:78: CMakeFiles/cmTC_5d55b.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-WfOKRX'
+        gmake: *** [Makefile:127: cmTC_5d55b/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wmissing-variable-declarations"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-aDcRlw"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-aDcRlw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wmissing-variable-declarations"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-aDcRlw'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_be22d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_be22d.dir/build.make CMakeFiles/cmTC_be22d.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-aDcRlw'
+        Building C object CMakeFiles/cmTC_be22d.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wmissing-variable-declarations -Wmissing-variable-declarations -o CMakeFiles/cmTC_be22d.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-aDcRlw/src.c
+        cc: error: unrecognized command-line option '-Wmissing-variable-declarations'; did you mean '-Wmissing-declarations'?
+        gmake[1]: *** [CMakeFiles/cmTC_be22d.dir/build.make:78: CMakeFiles/cmTC_be22d.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-aDcRlw'
+        gmake: *** [Makefile:127: cmTC_be22d/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wnewline-eof"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bDadWJ"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bDadWJ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wnewline-eof"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bDadWJ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_88553/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_88553.dir/build.make CMakeFiles/cmTC_88553.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bDadWJ'
+        Building C object CMakeFiles/cmTC_88553.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wnewline-eof -Wnewline-eof -o CMakeFiles/cmTC_88553.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bDadWJ/src.c
+        cc: error: unrecognized command-line option '-Wnewline-eof'
+        gmake[1]: *** [CMakeFiles/cmTC_88553.dir/build.make:78: CMakeFiles/cmTC_88553.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bDadWJ'
+        gmake: *** [Makefile:127: cmTC_88553/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wshift-sign-overflow"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dAzbP1"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dAzbP1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wshift-sign-overflow"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dAzbP1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_36fbc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_36fbc.dir/build.make CMakeFiles/cmTC_36fbc.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dAzbP1'
+        Building C object CMakeFiles/cmTC_36fbc.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wshift-sign-overflow -Wshift-sign-overflow -o CMakeFiles/cmTC_36fbc.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dAzbP1/src.c
+        cc: error: unrecognized command-line option '-Wshift-sign-overflow'; did you mean '-Wshift-count-overflow'?
+        gmake[1]: *** [CMakeFiles/cmTC_36fbc.dir/build.make:78: CMakeFiles/cmTC_36fbc.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dAzbP1'
+        gmake: *** [Makefile:127: cmTC_36fbc/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:463 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_COMPILER_OPTION_-Wstring-conversion"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-VIkpz5"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-VIkpz5"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_COMPILER_OPTION_-Wstring-conversion"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-VIkpz5'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_59612/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_59612.dir/build.make CMakeFiles/cmTC_59612.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-VIkpz5'
+        Building C object CMakeFiles/cmTC_59612.dir/src.c.o
+        /usr/bin/cc   -std=gnu11   -DHAVE_COMPILER_OPTION_-Wstring-conversion -Wstring-conversion -o CMakeFiles/cmTC_59612.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-VIkpz5/src.c
+        cc: error: unrecognized command-line option '-Wstring-conversion'; did you mean '-Wsign-conversion'?
+        gmake[1]: *** [CMakeFiles/cmTC_59612.dir/build.make:78: CMakeFiles/cmTC_59612.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-VIkpz5'
+        gmake: *** [Makefile:127: cmTC_59612/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:539 (check_c_source_compiles)"
+    checks:
+      - "Performing Test IS_LINUX_WITH_GLIBC"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MjKLBi"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MjKLBi"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "IS_LINUX_WITH_GLIBC"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MjKLBi'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1a1d1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1a1d1.dir/build.make CMakeFiles/cmTC_1a1d1.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MjKLBi'
+        Building C object CMakeFiles/cmTC_1a1d1.dir/src.c.o
+        /usr/bin/cc -DIS_LINUX_WITH_GLIBC -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_1a1d1.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MjKLBi/src.c
+        Linking C executable cmTC_1a1d1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1a1d1.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_1a1d1.dir/src.c.o -o cmTC_1a1d1 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-MjKLBi'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckLinkerFlag.cmake:37 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckLinkerFlag.cmake:44 (cmake_check_linker_flag)"
+      - "CMakeLists.txt:591 (check_linker_flag)"
+    checks:
+      - "Performing Test HAVE_LINKER_FLAG_UNDEFINED_VERSION"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-JPqcyN"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-JPqcyN"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_LINKER_FLAG_UNDEFINED_VERSION"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-JPqcyN'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4d579/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4d579.dir/build.make CMakeFiles/cmTC_4d579.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-JPqcyN'
+        Building C object CMakeFiles/cmTC_4d579.dir/src.c.o
+        /usr/bin/cc -DHAVE_LINKER_FLAG_UNDEFINED_VERSION -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_4d579.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-JPqcyN/src.c
+        Linking C executable cmTC_4d579
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4d579.dir/link.txt --verbose=1
+        /usr/bin/cc -Wl,--undefined-version CMakeFiles/cmTC_4d579.dir/src.c.o -o cmTC_4d579 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-JPqcyN'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "CMakeLists.txt:702 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BNfURt"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BNfURt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BNfURt'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1618d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1618d.dir/build.make CMakeFiles/cmTC_1618d.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BNfURt'
+        Building C object CMakeFiles/cmTC_1618d.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_1618d.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BNfURt/src.c
+        Linking C executable cmTC_1618d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1618d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_1618d.dir/src.c.o -o cmTC_1618d 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-BNfURt'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:736 (check_symbol_exists)"
+    checks:
+      - "Looking for pthread_condattr_setclock"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qPnhMt"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qPnhMt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_PTHREAD_CONDATTR_SETCLOCK"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qPnhMt'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9d459/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_9d459.dir/build.make CMakeFiles/cmTC_9d459.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qPnhMt'
+        Building C object CMakeFiles/cmTC_9d459.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_9d459.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qPnhMt/CheckSymbolExists.c
+        Linking C executable cmTC_9d459
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9d459.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_9d459.dir/CheckSymbolExists.c.o -o cmTC_9d459 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-qPnhMt'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/tuklib_cpucores.cmake:31 (check_c_source_compiles)"
+      - "cmake/tuklib_cpucores.cmake:169 (tuklib_cpucores_internal_check)"
+      - "CMakeLists.txt:1272 (tuklib_cpucores)"
+    checks:
+      - "Performing Test TUKLIB_CPUCORES_SCHED_GETAFFINITY"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DACKG5"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DACKG5"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "TUKLIB_CPUCORES_SCHED_GETAFFINITY"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DACKG5'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d06a7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d06a7.dir/build.make CMakeFiles/cmTC_d06a7.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DACKG5'
+        Building C object CMakeFiles/cmTC_d06a7.dir/src.c.o
+        /usr/bin/cc -DTUKLIB_CPUCORES_SCHED_GETAFFINITY -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_d06a7.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DACKG5/src.c
+        Linking C executable cmTC_d06a7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d06a7.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_d06a7.dir/src.c.o -o cmTC_d06a7 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-DACKG5'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/tuklib_physmem.cmake:28 (check_c_source_compiles)"
+      - "cmake/tuklib_physmem.cmake:138 (tuklib_physmem_internal_check)"
+      - "CMakeLists.txt:1273 (tuklib_physmem)"
+    checks:
+      - "Performing Test TUKLIB_PHYSMEM_SPECIAL"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bJzhyM"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bJzhyM"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "TUKLIB_PHYSMEM_SPECIAL"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bJzhyM'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9392f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_9392f.dir/build.make CMakeFiles/cmTC_9392f.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bJzhyM'
+        Building C object CMakeFiles/cmTC_9392f.dir/src.c.o
+        /usr/bin/cc -DTUKLIB_PHYSMEM_SPECIAL -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_9392f.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bJzhyM/src.c
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bJzhyM/src.c:5:13: error: unknown type name ‘compile’
+            5 |             compile error
+              |             ^~~~~~~
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bJzhyM/src.c:5:13: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ at end of input
+        gmake[1]: *** [CMakeFiles/cmTC_9392f.dir/build.make:78: CMakeFiles/cmTC_9392f.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-bJzhyM'
+        gmake: *** [Makefile:127: cmTC_9392f/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/tuklib_physmem.cmake:47 (check_c_source_compiles)"
+      - "cmake/tuklib_physmem.cmake:138 (tuklib_physmem_internal_check)"
+      - "CMakeLists.txt:1273 (tuklib_physmem)"
+    checks:
+      - "Performing Test TUKLIB_PHYSMEM_AIX"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Uf3Uyc"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Uf3Uyc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "TUKLIB_PHYSMEM_AIX"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Uf3Uyc'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d5eaa/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d5eaa.dir/build.make CMakeFiles/cmTC_d5eaa.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Uf3Uyc'
+        Building C object CMakeFiles/cmTC_d5eaa.dir/src.c.o
+        /usr/bin/cc -DTUKLIB_PHYSMEM_AIX -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_d5eaa.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Uf3Uyc/src.c
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Uf3Uyc/src.c:2:22: fatal error: sys/systemcfg.h: No such file or directory
+            2 |             #include <sys/systemcfg.h>
+              |                      ^~~~~~~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_d5eaa.dir/build.make:78: CMakeFiles/cmTC_d5eaa.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Uf3Uyc'
+        gmake: *** [Makefile:127: cmTC_d5eaa/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/tuklib_physmem.cmake:62 (check_c_source_compiles)"
+      - "cmake/tuklib_physmem.cmake:138 (tuklib_physmem_internal_check)"
+      - "CMakeLists.txt:1273 (tuklib_physmem)"
+    checks:
+      - "Performing Test TUKLIB_PHYSMEM_SYSCONF"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wqkqBP"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wqkqBP"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "TUKLIB_PHYSMEM_SYSCONF"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wqkqBP'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7c920/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7c920.dir/build.make CMakeFiles/cmTC_7c920.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wqkqBP'
+        Building C object CMakeFiles/cmTC_7c920.dir/src.c.o
+        /usr/bin/cc -DTUKLIB_PHYSMEM_SYSCONF -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_7c920.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wqkqBP/src.c
+        Linking C executable cmTC_7c920
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7c920.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_7c920.dir/src.c.o -o cmTC_7c920 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wqkqBP'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:1298 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_FUNC_ATTRIBUTE_CONSTRUCTOR"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Vf1OBf"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Vf1OBf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_FUNC_ATTRIBUTE_CONSTRUCTOR"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Vf1OBf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d747c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d747c.dir/build.make CMakeFiles/cmTC_d747c.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Vf1OBf'
+        Building C object CMakeFiles/cmTC_d747c.dir/src.c.o
+        /usr/bin/cc -DHAVE_FUNC_ATTRIBUTE_CONSTRUCTOR -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -Werror -std=gnu11 -o CMakeFiles/cmTC_d747c.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Vf1OBf/src.c
+        Linking C executable cmTC_d747c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d747c.dir/link.txt --verbose=1
+        /usr/bin/cc  -Werror CMakeFiles/cmTC_d747c.dir/src.c.o -o cmTC_d747c 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Vf1OBf'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "CMakeLists.txt:1321 (check_include_file)"
+    checks:
+      - "Looking for cpuid.h"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Yy4iCv"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Yy4iCv"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_CPUID_H"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Yy4iCv'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f6704/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f6704.dir/build.make CMakeFiles/cmTC_f6704.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Yy4iCv'
+        Building C object CMakeFiles/cmTC_f6704.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_f6704.dir/CheckIncludeFile.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Yy4iCv/CheckIncludeFile.c
+        Linking C executable cmTC_f6704
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f6704.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_f6704.dir/CheckIncludeFile.c.o -o cmTC_f6704 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-Yy4iCv'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "CMakeLists.txt:1325 (check_include_file)"
+    checks:
+      - "Looking for immintrin.h"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dXJE3u"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dXJE3u"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_IMMINTRIN_H"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dXJE3u'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cb1a7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cb1a7.dir/build.make CMakeFiles/cmTC_cb1a7.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dXJE3u'
+        Building C object CMakeFiles/cmTC_cb1a7.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_cb1a7.dir/CheckIncludeFile.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dXJE3u/CheckIncludeFile.c
+        Linking C executable cmTC_cb1a7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cb1a7.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_cb1a7.dir/CheckIncludeFile.c.o -o cmTC_cb1a7 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-dXJE3u'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:1330 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE__MM_MOVEMASK_EPI8"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-SVAsYN"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-SVAsYN"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE__MM_MOVEMASK_EPI8"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-SVAsYN'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9b2a8/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_9b2a8.dir/build.make CMakeFiles/cmTC_9b2a8.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-SVAsYN'
+        Building C object CMakeFiles/cmTC_9b2a8.dir/src.c.o
+        /usr/bin/cc -DHAVE__MM_MOVEMASK_EPI8 -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_9b2a8.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-SVAsYN/src.c
+        Linking C executable cmTC_9b2a8
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9b2a8.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_9b2a8.dir/src.c.o -o cmTC_9b2a8 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-SVAsYN'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:1347 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_USABLE_CLMUL"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wayuM4"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wayuM4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_USABLE_CLMUL"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wayuM4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_183d3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_183d3.dir/build.make CMakeFiles/cmTC_183d3.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wayuM4'
+        Building C object CMakeFiles/cmTC_183d3.dir/src.c.o
+        /usr/bin/cc -DHAVE_USABLE_CLMUL -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_183d3.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wayuM4/src.c
+        Linking C executable cmTC_183d3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_183d3.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_183d3.dir/src.c.o -o cmTC_183d3 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wayuM4'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:1376 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_ARM64_CRC32"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XT15D1"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XT15D1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_ARM64_CRC32"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XT15D1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_950f9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_950f9.dir/build.make CMakeFiles/cmTC_950f9.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XT15D1'
+        Building C object CMakeFiles/cmTC_950f9.dir/src.c.o
+        /usr/bin/cc -DHAVE_ARM64_CRC32 -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_950f9.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XT15D1/src.c
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XT15D1/src.c:5:22: fatal error: arm_acle.h: No such file or directory
+            5 |             #include <arm_acle.h>
+              |                      ^~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_950f9.dir/build.make:78: CMakeFiles/cmTC_950f9.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XT15D1'
+        gmake: *** [Makefile:127: cmTC_950f9/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:1432 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_LOONGARCH_CRC32"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-30KWPa"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-30KWPa"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_LOONGARCH_CRC32"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-30KWPa'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ddbdd/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ddbdd.dir/build.make CMakeFiles/cmTC_ddbdd.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-30KWPa'
+        Building C object CMakeFiles/cmTC_ddbdd.dir/src.c.o
+        /usr/bin/cc -DHAVE_LOONGARCH_CRC32 -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_ddbdd.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-30KWPa/src.c
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-30KWPa/src.c:3:17: error: #error 
+            3 |             #   error
+              |                 ^~~~~
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-30KWPa/src.c:6:22: fatal error: larchintrin.h: No such file or directory
+            6 |             #include <larchintrin.h>
+              |                      ^~~~~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_ddbdd.dir/build.make:78: CMakeFiles/cmTC_ddbdd.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-30KWPa'
+        gmake: *** [Makefile:127: cmTC_ddbdd/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:1835 (check_symbol_exists)"
+    checks:
+      - "Looking for getopt_long"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XJZCMN"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XJZCMN"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_GETOPT_LONG"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XJZCMN'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3769a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3769a.dir/build.make CMakeFiles/cmTC_3769a.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XJZCMN'
+        Building C object CMakeFiles/cmTC_3769a.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_3769a.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XJZCMN/CheckSymbolExists.c
+        Linking C executable cmTC_3769a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3769a.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_3769a.dir/CheckSymbolExists.c.o -o cmTC_3769a 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-XJZCMN'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:1901 (check_symbol_exists)"
+    checks:
+      - "Looking for cap_rights_limit"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rqq2ag"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rqq2ag"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_CAP_RIGHTS_LIMIT"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rqq2ag'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_604c1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_604c1.dir/build.make CMakeFiles/cmTC_604c1.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rqq2ag'
+        Building C object CMakeFiles/cmTC_604c1.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_604c1.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rqq2ag/CheckSymbolExists.c
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rqq2ag/CheckSymbolExists.c:2:10: fatal error: sys/capsicum.h: No such file or directory
+            2 | #include <sys/capsicum.h>
+              |          ^~~~~~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_604c1.dir/build.make:78: CMakeFiles/cmTC_604c1.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rqq2ag'
+        gmake: *** [Makefile:127: cmTC_604c1/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:1911 (check_symbol_exists)"
+    checks:
+      - "Looking for pledge"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_PLEDGE"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_87edf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_87edf.dir/build.make CMakeFiles/cmTC_87edf.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh'
+        Building C object CMakeFiles/cmTC_87edf.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_87edf.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh/CheckSymbolExists.c
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh/CheckSymbolExists.c: In function ‘main’:
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh/CheckSymbolExists.c:8:19: error: ‘pledge’ undeclared (first use in this function)
+            8 |   return ((int*)(&pledge))[argc];
+              |                   ^~~~~~
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh/CheckSymbolExists.c:8:19: note: each undeclared identifier is reported only once for each function it appears in
+        gmake[1]: *** [CMakeFiles/cmTC_87edf.dir/build.make:78: CMakeFiles/cmTC_87edf.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-wEmIqh'
+        gmake: *** [Makefile:127: cmTC_87edf/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:1923 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_LINUX_LANDLOCK"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rLcGPU"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rLcGPU"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_LINUX_LANDLOCK"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rLcGPU'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_692eb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_692eb.dir/build.make CMakeFiles/cmTC_692eb.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rLcGPU'
+        Building C object CMakeFiles/cmTC_692eb.dir/src.c.o
+        /usr/bin/cc -DHAVE_LINUX_LANDLOCK -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_692eb.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rLcGPU/src.c
+        Linking C executable cmTC_692eb
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_692eb.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_692eb.dir/src.c.o -o cmTC_692eb 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rLcGPU'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "cmake/tuklib_progname.cmake:16 (check_symbol_exists)"
+      - "CMakeLists.txt:2026 (tuklib_progname)"
+    checks:
+      - "Looking for program_invocation_name"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-sFWuQ8"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-sFWuQ8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_PROGRAM_INVOCATION_NAME"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-sFWuQ8'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_70ebb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_70ebb.dir/build.make CMakeFiles/cmTC_70ebb.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-sFWuQ8'
+        Building C object CMakeFiles/cmTC_70ebb.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_70ebb.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-sFWuQ8/CheckSymbolExists.c
+        Linking C executable cmTC_70ebb
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_70ebb.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_70ebb.dir/CheckSymbolExists.c.o -o cmTC_70ebb 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-sFWuQ8'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "cmake/tuklib_mbstr.cmake:15 (check_symbol_exists)"
+      - "CMakeLists.txt:2027 (tuklib_mbstr)"
+    checks:
+      - "Looking for mbrtowc"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-31QNlo"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-31QNlo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_MBRTOWC"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-31QNlo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cd89d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cd89d.dir/build.make CMakeFiles/cmTC_cd89d.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-31QNlo'
+        Building C object CMakeFiles/cmTC_cd89d.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_cd89d.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-31QNlo/CheckSymbolExists.c
+        Linking C executable cmTC_cd89d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cd89d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_cd89d.dir/CheckSymbolExists.c.o -o cmTC_cd89d 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-31QNlo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "cmake/tuklib_mbstr.cmake:19 (check_symbol_exists)"
+      - "CMakeLists.txt:2027 (tuklib_mbstr)"
+    checks:
+      - "Looking for wcwidth"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rtgim2"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rtgim2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_WCWIDTH"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rtgim2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_42fed/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_42fed.dir/build.make CMakeFiles/cmTC_42fed.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rtgim2'
+        Building C object CMakeFiles/cmTC_42fed.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_42fed.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rtgim2/CheckSymbolExists.c
+        Linking C executable cmTC_42fed
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_42fed.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_42fed.dir/CheckSymbolExists.c.o -o cmTC_42fed 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-rtgim2'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "cmake/tuklib_mbstr.cmake:23 (check_symbol_exists)"
+      - "CMakeLists.txt:2027 (tuklib_mbstr)"
+    checks:
+      - "Looking for vasprintf"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-HCf3ce"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-HCf3ce"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_VASPRINTF"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-HCf3ce'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_07b67/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_07b67.dir/build.make CMakeFiles/cmTC_07b67.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-HCf3ce'
+        Building C object CMakeFiles/cmTC_07b67.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_07b67.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-HCf3ce/CheckSymbolExists.c
+        Linking C executable cmTC_07b67
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_07b67.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_07b67.dir/CheckSymbolExists.c.o -o cmTC_07b67 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-HCf3ce'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:2223 (check_symbol_exists)"
+    checks:
+      - "Looking for optreset"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_OPTRESET"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_44f42/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_44f42.dir/build.make CMakeFiles/cmTC_44f42.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf'
+        Building C object CMakeFiles/cmTC_44f42.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_44f42.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf/CheckSymbolExists.c
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf/CheckSymbolExists.c: In function ‘main’:
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf/CheckSymbolExists.c:8:19: error: ‘optreset’ undeclared (first use in this function)
+            8 |   return ((int*)(&optreset))[argc];
+              |                   ^~~~~~~~
+        /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf/CheckSymbolExists.c:8:19: note: each undeclared identifier is reported only once for each function it appears in
+        gmake[1]: *** [CMakeFiles/cmTC_44f42.dir/build.make:78: CMakeFiles/cmTC_44f42.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-vmS2wf'
+        gmake: *** [Makefile:127: cmTC_44f42/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:2227 (check_symbol_exists)"
+    checks:
+      - "Looking for getrlimit"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-H6y5wm"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-H6y5wm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_GETRLIMIT"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-H6y5wm'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a6777/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a6777.dir/build.make CMakeFiles/cmTC_a6777.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-H6y5wm'
+        Building C object CMakeFiles/cmTC_a6777.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_a6777.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-H6y5wm/CheckSymbolExists.c
+        Linking C executable cmTC_a6777
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a6777.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_a6777.dir/CheckSymbolExists.c.o -o cmTC_a6777 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-H6y5wm'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:2230 (check_symbol_exists)"
+    checks:
+      - "Looking for posix_fadvise"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-r9Mh2T"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-r9Mh2T"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_POSIX_FADVISE"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-r9Mh2T'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_babee/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_babee.dir/build.make CMakeFiles/cmTC_babee.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-r9Mh2T'
+        Building C object CMakeFiles/cmTC_babee.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_babee.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-r9Mh2T/CheckSymbolExists.c
+        Linking C executable cmTC_babee
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_babee.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_babee.dir/CheckSymbolExists.c.o -o cmTC_babee 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-r9Mh2T'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSourceCompiles.cmake:77 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckStructHasMember.cmake:77 (CHECK_SOURCE_COMPILES)"
+      - "CMakeLists.txt:2234 (check_struct_has_member)"
+    checks:
+      - "Performing Test HAVE_STRUCT_STAT_ST_ATIM_TV_NSEC"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-q97PJV"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-q97PJV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_STRUCT_STAT_ST_ATIM_TV_NSEC"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-q97PJV'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_26f8f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_26f8f.dir/build.make CMakeFiles/cmTC_26f8f.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-q97PJV'
+        Building C object CMakeFiles/cmTC_26f8f.dir/src.c.o
+        /usr/bin/cc -DHAVE_STRUCT_STAT_ST_ATIM_TV_NSEC -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_26f8f.dir/src.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-q97PJV/src.c
+        Linking C executable cmTC_26f8f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_26f8f.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_26f8f.dir/src.c.o -o cmTC_26f8f 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-q97PJV'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:2254 (check_symbol_exists)"
+    checks:
+      - "Looking for futimens"
+    directories:
+      source: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-eqlU4f"
+      binary: "/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-eqlU4f"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_FUTIMENS"
+      cached: true
+      stdout: |
+        Change Dir: '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-eqlU4f'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3ddf1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3ddf1.dir/build.make CMakeFiles/cmTC_3ddf1.dir/build
+        gmake[1]: Entering directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-eqlU4f'
+        Building C object CMakeFiles/cmTC_3ddf1.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_ALL_SOURCE -D_DARWIN_C_SOURCE -D_GNU_SOURCE -D_NETBSD_SOURCE -D_OPENBSD_SOURCE -D_POSIX_PTHREAD_SEMANTICS -D_TANDEM_SOURCE -D__EXTENSIONS__  -std=gnu11 -o CMakeFiles/cmTC_3ddf1.dir/CheckSymbolExists.c.o -c /srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-eqlU4f/CheckSymbolExists.c
+        Linking C executable cmTC_3ddf1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3ddf1.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_3ddf1.dir/CheckSymbolExists.c.o -o cmTC_3ddf1 
+        gmake[1]: Leaving directory '/srv/fb2/mei8085/0994-xz-2-83e65fa2/build/CMakeFiles/CMakeScratch/TryCompile-eqlU4f'
+        
+      exitCode: 0
+...

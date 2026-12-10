@@ -223,6 +223,11 @@ lzma_alone_decoder_init(lzma_next_coder *next, const lzma_allocator *allocator,
 		coder->next = LZMA_NEXT_CODER_INIT;
 	}
 
+	// If this object is being reinitialized, free the LZMA decoder left
+	// over from the previous file so that its memory cannot stay hidden
+	// from the new memory usage limit. No-op on the first initialization.
+	lzma_next_end(&coder->next, allocator);
+
 	coder->sequence = SEQ_PROPERTIES;
 	coder->picky = picky;
 	coder->pos = 0;

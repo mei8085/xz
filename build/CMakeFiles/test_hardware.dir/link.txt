@@ -1,0 +1,1 @@
+/usr/bin/cc -O2 -DNDEBUG CMakeFiles/test_hardware.dir/tests/test_hardware.c.o -o tests_bin/test_hardware  liblzma.a 
