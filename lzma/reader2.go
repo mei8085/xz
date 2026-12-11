@@ -15,6 +15,11 @@ import (
 // format.
 type Reader2Config struct {
 	DictCap int
+	// Strict rejects data following the end-of-stream chunk of a
+	// standalone LZMA2 stream. It must not be enabled when the LZMA2
+	// stream is embedded in an XZ block, where block padding and the
+	// integrity check legitimately follow.
+	Strict bool
 }
 
 // fill converts the zero values of the configuration to the default values.
@@ -46,13 +51,19 @@ type Reader2 struct {
 	ur          *uncompressedReader
 	decoder     *decoder
 	chunkReader io.Reader
+	// lbr serves the compressed payload of the current chunk. It tracks
+	// how many of the declared compressed bytes remain, which is checked
+	// when the chunk has been decoded.
+	lbr *limitedByteReader
+	// strict rejects data following the end-of-stream chunk.
+	strict bool
 
 	cstate chunkState
 }
 
 // NewReader2 creates a reader for an LZMA2 chunk sequence.
 func NewReader2(lzma2 io.Reader) (r *Reader2, err error) {
-	return Reader2Config{}.NewReader2(lzma2)
+	return Reader2Config{Strict: true}.NewReader2(lzma2)
 }
 
 // NewReader2 creates an LZMA2 reader using the given configuration.
@@ -60,7 +71,7 @@ func (c Reader2Config) NewReader2(lzma2 io.Reader) (r *Reader2, err error) {
 	if err = c.Verify(); err != nil {
 		return nil, err
 	}
-	r = &Reader2{r: lzma2, cstate: start}
+	r = &Reader2{r: lzma2, cstate: start, strict: c.Strict}
 	r.dict, err = newDecoderDict(c.DictCap)
 	if err != nil {
 		return nil, err
@@ -79,6 +90,12 @@ func uncompressed(ctype chunkType) bool {
 
 // startChunk parses a new chunk.
 func (r *Reader2) startChunk() error {
+	// A previous compressed chunk must have consumed exactly the bytes
+	// declared by its header. Bytes left over must not be interpreted as
+	// another chunk header.
+	if r.lbr != nil && r.lbr.remaining() != 0 {
+		return errChunkData
+	}
 	r.chunkReader = nil
 	header, err := readChunkHeader(r.r)
 	if err != nil {
@@ -92,6 +109,13 @@ func (r *Reader2) startChunk() error {
 		return err
 	}
 	if r.cstate == stop {
+		if r.strict {
+			// A standalone LZMA2 stream ends with the end-of-stream
+			// chunk; nothing may follow it.
+			if err = r.checkTrailingData(); err != nil {
+				return err
+			}
+		}
 		return io.EOF
 	}
 	if header.ctype == cUD || header.ctype == cLRND {
@@ -105,12 +129,19 @@ func (r *Reader2) startChunk() error {
 			r.ur = newUncompressedReader(r.r, r.dict, size)
 		}
 		r.chunkReader = r.ur
+		r.lbr = nil
 		return nil
 	}
-	br := ByteReader(io.LimitReader(r.r, int64(header.compressed)+1))
+	// Limit the range decoder to exactly the declared compressed payload
+	// and keep track of any bytes the decoder fails to consume.
+	if r.lbr == nil {
+		r.lbr = newLimitedByteReader(r.r, int64(header.compressed)+1)
+	} else {
+		*r.lbr = *newLimitedByteReader(r.r, int64(header.compressed)+1)
+	}
 	if r.decoder == nil {
 		state := newState(header.props)
-		r.decoder, err = newDecoder(br, state, r.dict, size)
+		r.decoder, err = newDecoder2(r.lbr, state, r.dict, size)
 		if err != nil {
 			return err
 		}
@@ -123,7 +154,7 @@ func (r *Reader2) startChunk() error {
 	case cLRN, cLRND:
 		r.decoder.State = newState(header.props)
 	}
-	err = r.decoder.Reopen(br, size)
+	err = r.decoder.Reopen2(r.lbr, size)
 	if err != nil {
 		return err
 	}
@@ -135,6 +166,9 @@ func (r *Reader2) startChunk() error {
 func (r *Reader2) Read(p []byte) (n int, err error) {
 	if r.err != nil {
 		return 0, r.err
+	}
+	if len(p) == 0 {
+		return 0, nil
 	}
 	for n < len(p) {
 		var k int
@@ -162,6 +196,25 @@ func (r *Reader2) Read(p []byte) (n int, err error) {
 // end-of-stream chunk.
 func (r *Reader2) EOS() bool {
 	return r.cstate == stop
+}
+
+// checkTrailingData reports an error if the underlying reader still
+// provides data after an end-of-stream chunk has been read.
+func (r *Reader2) checkTrailingData() error {
+	b := make([]byte, 1)
+	n, err := io.ReadFull(r.r, b)
+	if err == io.EOF {
+		return nil
+	}
+	if err != nil && err != io.ErrUnexpectedEOF {
+		// Propagate actual read errors instead of treating them as
+		// the end of the stream.
+		return err
+	}
+	if n == 1 {
+		return errTrailingData
+	}
+	return nil
 }
 
 // uncompressedReader is used to read uncompressed chunks.

@@ -28,6 +28,11 @@ type decoder struct {
 	eos bool
 	// EOS marker found
 	eosMarker bool
+	// lzma2 is true when the decoder processes an LZMA2 chunk. In LZMA2
+	// every chunk has a declared uncompressed size and must end by
+	// producing exactly that many bytes; an LZMA end-of-stream marker is
+	// not permitted.
+	lzma2 bool
 }
 
 // newDecoder creates a new decoder instance. The parameter size provides
@@ -49,6 +54,21 @@ func newDecoder(br io.ByteReader, state *state, dict *decoderDict, size int64) (
 	return d, nil
 }
 
+// newDecoder2 creates a decoder for an LZMA2 chunk. LZMA2 chunks always
+// provide their uncompressed size and are not allowed to use the LZMA
+// end-of-stream marker.
+func newDecoder2(br io.ByteReader, state *state, dict *decoderDict, size int64) (d *decoder, err error) {
+	d, err = newDecoder(br, state, dict, size)
+	if err != nil {
+		if errors.Is(err, errLimitedEOF) {
+			err = errChunkData
+		}
+		return nil, err
+	}
+	d.lzma2 = true
+	return d, nil
+}
+
 // Reopen restarts the decoder with a new byte reader and a new size. Reopen
 // resets the Decompressed counter to zero.
 func (d *decoder) Reopen(br io.ByteReader, size int64) error {
@@ -59,6 +79,19 @@ func (d *decoder) Reopen(br io.ByteReader, size int64) error {
 	d.start = d.Dict.pos()
 	d.size = size
 	d.eos = false
+	d.eosMarker = false
+	return nil
+}
+
+// Reopen2 restarts the decoder for another LZMA2 chunk.
+func (d *decoder) Reopen2(br io.ByteReader, size int64) error {
+	d.lzma2 = true
+	if err := d.Reopen(br, size); err != nil {
+		if errors.Is(err, errLimitedEOF) {
+			return errChunkData
+		}
+		return err
+	}
 	return nil
 }
 
@@ -202,6 +235,13 @@ func (d *decoder) decompress() error {
 		case nil:
 			// break
 		case errEOS:
+			if d.lzma2 {
+				// LZMA2 chunks must terminate by reaching their
+				// declared uncompressed size, not by an LZMA EOS
+				// marker. Don't set eos, so the failure keeps being
+				// reported instead of a plain io.EOF.
+				return errChunkEOS
+			}
 			d.eos = true
 			if !d.rd.possiblyAtEnd() {
 				return errDataAfterEOS
@@ -211,8 +251,18 @@ func (d *decoder) decompress() error {
 			}
 			return io.EOF
 		case io.EOF:
+			if d.lzma2 {
+				// The encoded chunk data ran out before the declared
+				// uncompressed size has been produced.
+				return errChunkData
+			}
 			d.eos = true
 			return io.ErrUnexpectedEOF
+		case errLimitedEOF:
+			// All compressed bytes declared by the LZMA2 chunk header
+			// have been consumed without reaching the declared
+			// uncompressed size.
+			return errChunkData
 		default:
 			return err
 		}
@@ -229,9 +279,18 @@ func (d *decoder) decompress() error {
 				case nil:
 					return errSize
 				case io.EOF:
+					if d.lzma2 {
+						return errChunkData
+					}
 					return io.ErrUnexpectedEOF
+				case errLimitedEOF:
+					// The limitedByteReader is only used for LZMA2
+					// chunks.
+					return errChunkData
 				case errEOS:
-					break
+					if d.lzma2 {
+						return errChunkEOS
+					}
 				default:
 					return err
 				}
@@ -267,6 +326,12 @@ func (d *decoder) Read(p []byte) (n int, err error) {
 		}
 		if err = d.decompress(); err != nil && err != io.EOF {
 			return n, err
+		}
+		if d.lzma2 && d.Dict.Buffered() == 0 && !d.eos {
+			// No data could be produced and the chunk hasn't
+			// reached its declared size: the encoded data is
+			// incomplete or corrupt.
+			return n, errChunkData
 		}
 	}
 }

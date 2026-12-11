@@ -170,23 +170,38 @@ func (h *chunkHeader) UnmarshalBinary(data []byte) error {
 
 	h.uncompressed = uint32(uint16BE(data[1:3]))
 	if c <= cU {
+		// The 16-bit field stores uncompressed size minus one, so the
+		// actual size is in [1, 65536].
 		return nil
 	}
 	h.uncompressed |= uint32(data[0]&^hLRND) << 16
+	// The 21-bit field stores uncompressed size minus one, so the
+	// actual size is in [1, 2 MiB].
+	if h.uncompressed >= maxUncompressed {
+		return errChunkSize
+	}
 
 	h.compressed = uint16BE(data[3:5])
+	// The 16-bit field stores compressed size minus one, so the actual
+	// size is in [1, 64 KiB].
+	if int64(h.compressed) >= maxCompressed {
+		return errChunkSize
+	}
 	if c <= cLR {
 		return nil
 	}
 
 	h.props, err = PropertiesForCode(data[5])
+	if err != nil {
+		return err
+	}
 	if !(h.props.LC+h.props.LP <= 4) {
 		return fmt.Errorf(
 			"lzma2: LC(%d) + LP(%d) %w",
 			h.props.LC, h.props.LP, errInvalidLCLP)
 	}
 
-	return err
+	return nil
 }
 
 // MarshalBinary encodes the chunk header value. The function checks

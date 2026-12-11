@@ -126,5 +126,9 @@ func (d *decoderDict) Write(p []byte) (n int, err error) {
 // decoder dictionary.
 func (d *decoderDict) Available() int { return d.buf.Available() }
 
+// Buffered returns the number of bytes that can be read from the
+// dictionary without decoding more data.
+func (d *decoderDict) Buffered() int { return d.buf.Buffered() }
+
 // Read reads data from the buffer contained in the decoder dictionary.
 func (d *decoderDict) Read(p []byte) (n int, err error) { return d.buf.Read(p) }

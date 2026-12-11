@@ -85,6 +85,10 @@ func (f lzmaFilter) reader(r io.Reader, c *ReaderConfig) (fr io.Reader,
 		}
 	}
 	config.DictCap = int(f.dictCap)
+	// The LZMA2 stream inside an XZ block is followed by block padding
+	// and the integrity check, so the strict end-of-stream check must
+	// stay disabled.
+	config.Strict = false
 
 	fr, err = config.NewReader2(r)
 	if err != nil {
