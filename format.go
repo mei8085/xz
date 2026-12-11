@@ -319,6 +319,13 @@ func readBlockHeader(r io.Reader) (h *blockHeader, n int, err error) {
 	z, err := io.CopyN(&buf, r, 1)
 	n = int(z)
 	if err != nil {
+		// A stream must end with the index and footer. If the block
+		// header indicator cannot be read, the stream is truncated;
+		// a clean end of input is never a valid block header
+		// boundary.
+		if err == io.EOF {
+			err = io.ErrUnexpectedEOF
+		}
 		return nil, n, err
 	}
 	s := buf.Bytes()[0]
@@ -332,6 +339,9 @@ func readBlockHeader(r io.Reader) (h *blockHeader, n int, err error) {
 	z, err = io.CopyN(&buf, r, int64(headerLen-1))
 	n += int(z)
 	if err != nil {
+		if err == io.EOF {
+			err = io.ErrUnexpectedEOF
+		}
 		return nil, n, err
 	}
 

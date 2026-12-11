@@ -81,6 +81,11 @@ func (c ReaderConfig) NewReader(xz io.Reader) (r *Reader, err error) {
 	if err = c.Verify(); err != nil {
 		return nil, err
 	}
+	// Guard against an underlying reader that returns no data and no
+	// error forever, which would otherwise make the container loops
+	// spin without progress. All stream, block, index and footer reads
+	// derive from this wrapped reader.
+	xz = newProgressReader(xz)
 	r = &Reader{
 		ReaderConfig: c,
 		xz:           xz,
@@ -108,6 +113,16 @@ func (r *Reader) Read(p []byte) (n int, err error) {
 				}
 				return n, io.EOF
 			}
+			// Consume stream padding, groups of four null bytes,
+			// and look for the next stream. The xz specification
+			// puts no upper bound on the amount of stream
+			// padding, so every null-aligned group is accepted.
+			// The loop is bounded by the underlying reader: a
+			// clean end of input makes newStreamReader return
+			// io.EOF, an incomplete header is reported as
+			// ErrUnexpectedEOF and any other read error is
+			// propagated, so a truncated or corrupt container
+			// cannot keep the reader waiting forever.
 			for {
 				r.sr, err = r.ReaderConfig.newStreamReader(r.xz)
 				if err != errPadding {
@@ -115,6 +130,14 @@ func (r *Reader) Read(p []byte) (n int, err error) {
 				}
 			}
 			if err != nil {
+				// A clean end of input after complete streams
+				// (and allowed padding) is the normal end of the
+				// concatenated container. Any shorter read inside
+				// newStreamReader is already reported as
+				// ErrUnexpectedEOF.
+				if err == io.EOF {
+					return n, io.EOF
+				}
 				return n, err
 			}
 		}
@@ -217,6 +240,13 @@ func (r *streamReader) Read(p []byte) (n int, err error) {
 						return n, err
 					}
 					return n, io.EOF
+				}
+				// A stream can only terminate at the index
+				// indicator. Any other end of input while
+				// expecting a block header means the stream is
+				// truncated.
+				if err == io.EOF {
+					err = io.ErrUnexpectedEOF
 				}
 				return n, err
 			}
